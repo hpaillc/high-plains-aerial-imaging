@@ -1,0 +1,120 @@
+/* High Plains Aerial Imaging • Shared colors for all page templates */
+:root {
+  --navy: #04142f;
+  --enterprise: #0a3470;
+  --sky: #137ad5;
+  --pine: #003427;
+  --field: #096036;
+  --leaf: #148041;
+  --gold: #ffc454;
+  --silver: #d6dfe9;
+  --paper: #f6f8fb;
+  --wash: #e7eef7;
+  --ink: #142339;
+  --muted: #455871;
+  --line: #c7d3e0;
+  --blue: #0958a4;
+  --link: var(--blue);
+  --card-title: var(--enterprise);
+  --card-fill: #fff;
+  --card-hover: #f0f6ff;
+  --accent: var(--sky);
+  --banner: linear-gradient(115deg, var(--navy) 5%, #082452 58%, #0c4986);
+  --metal: linear-gradient(175deg, #edf2f8, #fff 48%, #dde5ee);
+}
+
+html[data-division="agriculture"] {
+  --banner: linear-gradient(115deg, #031e20, var(--pine) 49%, var(--field));
+  --link: var(--field);
+  --accent: var(--leaf);
+}
+
+body, body.crop-page { background-color: var(--paper); color: var(--ink); }
+h2, h3 { color: var(--navy); }
+header, .site-header {
+  color: var(--navy);
+  background: var(--metal);
+  border-bottom-color: var(--silver);
+}
+.brand, nav a, .menu-toggle { color: var(--navy); }
+.menu-toggle { border-color: var(--navy); }
+.mark, .brand-mark {
+  color: white;
+  background: linear-gradient(145deg, var(--enterprise), var(--navy) 78%);
+  box-shadow: inset 0 -3px var(--sky);
+}
+.dropdown { background: white; box-shadow: 0 8px 24px #04142f21; }
+nav > a:not(.button, .nav-cta):hover, summary:hover, details[open] summary { color: var(--blue); }
+.dropdown a:hover, .dropdown a:focus-visible { background: var(--wash); color: var(--enterprise); }
+.dropdown a[href="agriculture-spraying.html"], .dropdown a[href="ranch-livestock-drone-services.html"] {
+  color: var(--field);
+}
+
+.hero, .contact, .crop-cta {
+  color: white;
+  background: var(--banner);
+  box-shadow: inset 0 -3px var(--accent);
+}
+.hero h1, .contact h2, .crop-cta h2 { color: white; }
+.hero p, .contact p, .crop-cta p, .contact .footnote { color: #eff5ff; }
+.hero figcaption, .hero .credentials { color: #dce8f8; }
+.hero .project-photo, .feature-image a, .about-portrait img, .credentials {
+  border-color: #d6dfe9a6;
+}
+.crumb, .project-jump a, .hero .text-link { color: var(--gold); }
+.crumb:hover, .project-jump a:hover, .hero .text-link:hover { color: white; }
+
+/* Keep a dark label even on the older templates' white-text buttons. */
+header .nav-cta, nav .button, .hero .button:not(.outline),
+.contact .button:not(.outline), .crop-button.primary {
+  background: var(--gold);
+  color: var(--navy);
+}
+header .nav-cta { color: var(--navy) !important; }
+nav .button, header .nav-cta { box-shadow: inset 0 0 0 1px #aa680e; }
+.button:hover, .crop-button:hover { filter: none; opacity: 1; }
+header .nav-cta:hover, nav .button:hover, .hero .button:not(.outline):hover,
+.contact .button:not(.outline):hover, .crop-button.primary:hover { background: #ffda86; }
+.button.outline, .crop-button.secondary { border-color: var(--silver); color: white; }
+.button.outline:hover, .crop-button.secondary:hover { background: #fff; color: var(--navy); }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 4px;
+}
+:is(.hero, .contact, .crop-hero, .crop-cta, footer) a:focus-visible { outline-color: var(--gold); }
+
+.tint, .gallery-image img { background-color: var(--wash); }
+.text-link, .quote-privacy a, .quote-contact a, .privacy-page a { color: var(--link); }
+.text-link:hover, .quote-privacy a:hover, .quote-contact a:hover, .privacy-page a:hover { color: var(--navy); }
+.cards article, .service-card, .pricing, .quote-panel, .county-grid li { border-top-color: var(--accent); }
+.cards h3, .service-card h3, .county-grid h3, .quote-contact h3 { color: var(--card-title); }
+.cards article, .service-card { background: var(--card-fill); }
+.service-card:hover, .service-card:focus-visible { background: var(--card-hover); }
+#agriculture, .service-card:is([href="agriculture-spraying.html"], [href="ranch-livestock-drone-services.html"]) {
+  --accent: var(--leaf);
+  --card-title: var(--field);
+  --card-fill: #eff8f2;
+  --card-hover: #e0f3e5;
+}
+[data-division="agriculture"] :is(.service-detail, .pricing) h2 { color: var(--field); }
+.pricing dd { color: var(--link); }
+.quote-details li::marker { color: var(--sky); }
+
+/* Keep the crop photograph visible behind a green contrast layer. */
+.crop-hero {
+  background-color: var(--pine);
+  background-image: linear-gradient(90deg, #021c19f5, #003427d9 48%, #00342755 90%), url("images/crop-health.jpg");
+}
+@media (max-width: 1100px) {
+  .crop-hero { background-image: linear-gradient(#021c19df, #003427cc), url("images/crop-health.jpg"); }
+}
+.crop-hero-copy .eyebrow, .crop-hero-copy h1 span, .footer-grid b { color: var(--gold); }
+.crop-copy h2, .crop-copy .eyebrow, .crop-feature h3, .crop-notice h3 { color: var(--field); }
+.crop-notice { border-left-color: var(--leaf); }
+.crop-image, .crop-feature { border-color: var(--line); }
+.crop-copy p, .crop-feature p, .crop-notice p, .privacy-page p, .privacy-page li { color: var(--muted); }
+.privacy-page .eyebrow { color: var(--link); }
+footer { background: var(--navy); color: var(--silver); }
+footer strong, footer a, .copyright a { color: white; }
+.copyright { color: var(--silver); }
+footer a:hover, .copyright a:hover { color: var(--gold); }
