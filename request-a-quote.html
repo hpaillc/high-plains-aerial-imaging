@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Request a Wyoming Drone Services Quote | High Plains Aerial Imaging</title><meta name="description" content="Tell High Plains Aerial Imaging about your Wyoming drone spraying, inspection, mapping, or aerial imaging project and request a quote."><style>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://hpai-quote-intake.hpai-4736.chatgpt.site/api/quotes"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Request a Wyoming Drone Services Quote | High Plains Aerial Imaging</title><meta name="description" content="Tell High Plains Aerial Imaging about your Wyoming drone spraying, inspection, mapping, or aerial imaging project and request a quote."><style>
 :root{color-scheme:light;--ink:#17212b;--muted:#46606f;--paper:#f5f7f8;--wash:#e9eff3;--green:#123c59;--gold:#d19a3a;--line:#d1dce3;--max:1180px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -75,7 +75,32 @@ header,.dropdown{background:#fff}.hero h1{font-size:clamp(2.6rem,6vw,4.6rem)}
 .quote-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start;gap:clamp(24px,5vw,65px)}
 .quote-panel{min-width:0;padding:clamp(18px,3.5vw,36px);border:1px solid var(--line);border-top:3px solid #21658f;background:#fff}
 .quote-panel h2,.quote-details h2{font-size:clamp(1.8rem,3vw,2.6rem)}
-.quote-panel iframe{max-width:100%}
+.quote-panel [hidden]{display:none!important}
+.quote-layout>*{min-width:0;overflow-wrap:anywhere}
+.quote-panel h2{margin-bottom:.65rem}
+#quote-request{margin:0}
+#quote-request fieldset{padding:0;margin:0;border:0;min-width:0}
+.quote-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.12rem 1rem}
+.quote-wide{grid-column:1/-1}
+.quote-fields label{display:block;min-width:0;font-size:1rem;font-weight:650;line-height:1.45}
+.quote-fields label span{font-size:.9rem;color:var(--muted);font-weight:400}
+.quote-fields :is(input,select,textarea){display:block;width:100%;min-width:0;min-height:46px;margin:.38rem 0 0;border:1px solid #8297ad;border-radius:3px;background:#fff;padding:.62rem .7rem;color:var(--ink);font:400 1rem/1.4 "Segoe UI",Arial,sans-serif}
+.quote-fields textarea{resize:vertical;min-height:7rem}
+.quote-fields :is(input,select,textarea):focus{border-color:var(--link,#0958a4);outline:3px solid #137ad544;outline-offset:1px}
+.quote-fields :is(input,select,textarea):user-invalid{border-color:#a32f2f}
+.quote-fields ::placeholder{color:#536680;opacity:1}
+.quote-fields select{cursor:pointer}
+.quote-help,.quote-privacy{font-size:.94rem;line-height:1.5;color:var(--muted)}
+.quote-submit{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.25rem}
+.quote-panel .button{background:var(--enterprise,#0a3470);min-height:48px;padding:.76rem 1.3rem;font:700 1rem/1.35 "Segoe UI",Arial,sans-serif;cursor:pointer;border-radius:3px}
+.quote-panel .button:hover{background:var(--navy,#04142f)}
+.quote-panel .button:disabled{cursor:progress;background:#455871}
+#quote-error:not(:empty){border-left:4px solid #a32f2f;padding:.7rem .9rem;margin:1rem 0 0;color:#712321;background:#fff1f0}
+#quote-confirmation strong{display:block;margin:1rem 0;font-size:1.15rem;color:var(--field,#096036)}
+#quote-confirmation:focus{outline:none}
+#new-request{border:0;background:none;padding:.4rem 0;text-decoration:underline;font:inherit;font-weight:650;cursor:pointer}
+@media(max-width:550px),(min-width:781px) and (max-width:960px){.quote-fields{grid-template-columns:minmax(0,1fr)}.quote-submit .button{width:100%}}
+
 .quote-details ul{padding-left:1.2rem;margin-top:0}
 .quote-details li{margin-bottom:.5rem}
 .form-fallback,.quote-privacy{margin:1.25rem 0 0;font-size:.9rem;color:var(--muted)}
@@ -91,7 +116,48 @@ header,.dropdown{background:#fff}.hero h1{font-size:clamp(2.6rem,6vw,4.6rem)}
 <li><a href="aerial-mapping-photogrammetry.html">Aerial Mapping</a></li>
 <li><a href="ranch-livestock-drone-services.html">Ranch &amp; Livestock</a></li>
 <li><a href="property-drone-inspections.html">Property Inspections</a></li>
-<li><a href="commercial-drone-inspections.html">Commercial Inspections</a></li></ul></details><a href="projects.html">Projects</a><a href="wyoming-service-area.html">Service Area</a><a href="about.html">About</a><a class="button" href="#quote-form" aria-current="page">Request a Quote</a></nav></div></header><main><section class="hero quote-hero"><div class="wrap"><div class="copy"><h1>Request a quote</h1><p>Tell me where the job is, what you need done, and when you need it. I’ll follow up to talk through the work and put together an itemized quote.</p></div></div></section><section id="quote-form" class="quote-section"><div class="wrap quote-layout"><div class="quote-panel"><h2>Tell me about the job</h2><div class="hs-form-frame" data-region="na2" data-form-id="fe9786f8-ab44-4f1e-a049-9b7818e31f9c" data-portal-id="247872141"></div><p class="form-fallback">If the form doesn’t load here, <a class="text-link" href="https://43krd9.share-na2.hsforms.com/2_peG-KtETx6gSZt4GOMfnA">open it directly in HubSpot</a>.</p><p class="quote-privacy">I use your information to respond to your request. <a href="https://highplainsaerialimagingllc.com/privacy.html">Read the privacy policy</a>.</p></div><aside class="quote-details"><h2>What helps me price the job</h2><ul><li>The job address or nearest town.</li><li>What you need sprayed, inspected, mapped, or photographed.</li><li>The size of the area and when you need the work done.</li><li>Anything I should know about access or the photos, maps, or files you need back.</li></ul><div class="quote-contact"><h3>Prefer to talk it through?</h3><p><a class="text-link" href="tel:+19062216175">Call 906-221-6175</a></p><p><a href="mailto:highplainsimaging590@gmail.com">highplainsimaging590@gmail.com</a></p></div></aside></div></section></main><footer><div class="wrap foot"><strong>High Plains Aerial Imaging LLC</strong><a href="services.html">All Services</a><a href="tel:+19062216175">906-221-6175</a></div></footer><script>const button = document.querySelector('.menu-toggle');
+<li><a href="commercial-drone-inspections.html">Commercial Inspections</a></li></ul></details><a href="projects.html">Projects</a><a href="wyoming-service-area.html">Service Area</a><a href="about.html">About</a><a class="button" href="#quote-form" aria-current="page">Request a Quote</a></nav></div></header><main><section class="hero quote-hero"><div class="wrap"><div class="copy"><h1>Request a quote</h1><p>Tell me where the job is, what you need done, and when you need it. I’ll follow up to talk through the work and put together an itemized quote.</p></div></div></section><section id="quote-form" class="quote-section"><div class="wrap quote-layout"><div class="quote-panel"><h2 id="quote-title">Tell me about the job</h2>
+<p class="form-fallback" id="quote-fallback">If the form doesn’t appear, <a class="text-link" href="mailto:highplainsimaging590@gmail.com">email your project details</a> or <a class="text-link" href="tel:+19062216175">call 906-221-6175</a>.</p>
+<form id="quote-request" method="post" aria-labelledby="quote-title" hidden>
+  <p class="quote-help">Please fill in all fields unless marked optional.</p>
+  <fieldset>
+    <label hidden>Website<input name="website" type="text" tabindex="-1" autocomplete="off" maxlength="150"></label>
+    <div class="quote-fields">
+      <label>Your name<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+      <label>Company <span>(optional)</span><input type="text" name="company" autocomplete="organization" maxlength="150"></label>
+      <label>Email address<input type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" maxlength="254" required></label>
+      <label>Phone <span>(optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+      <label class="quote-wide">Service
+        <select name="service" required>
+          <option value="">Select a service</option>
+          <option>Construction mapping</option>
+          <option>Thermal inspection</option>
+          <option>Agricultural spraying</option>
+          <option>Cover crop seeding</option>
+          <option>Aerial imaging</option>
+          <option>3D modeling</option>
+          <option>Field mapping</option>
+          <option>Wind inspection</option>
+          <option value="Other">Other or unsure</option>
+        </select>
+      </label>
+      <label>Job location<input name="location" type="text" autocomplete="off" placeholder="Address or nearest town" maxlength="200" required></label>
+      <label>Timing <span>(optional)</span><input name="timing" type="text" placeholder="Date or time frame" maxlength="120"></label>
+      <label class="quote-wide">Project details<textarea name="details" rows="4" maxlength="3000" placeholder="What work do you need, and how large is the area?" required></textarea></label>
+    </div>
+    <p class="quote-privacy">I use your information to respond to your request. <a href="https://highplainsaerialimagingllc.com/privacy.html" target="_blank" rel="noopener">Read the privacy policy</a>.</p>
+    <div class="quote-submit">
+      <button type="submit" class="button">Send quote request</button>
+      <span role="status" id="quote-progress"></span>
+    </div>
+  </fieldset>
+  <div id="quote-error" role="alert" tabindex="-1"></div>
+</form>
+<div id="quote-confirmation" tabindex="-1" hidden>
+  <p>Your project details reached High Plains Aerial Imaging. Keep this reference number for your records.</p>
+  <strong id="quote-reference"></strong>
+  <button type="button" id="new-request" class="text-link">Request a quote for another project</button>
+</div></div><aside class="quote-details"><h2>What helps me price the job</h2><ul><li>The job address or nearest town.</li><li>What you need sprayed, inspected, mapped, or photographed.</li><li>The size of the area and when you need the work done.</li><li>Anything I should know about access or the photos, maps, or files you need back.</li></ul><div class="quote-contact"><h3>Prefer to talk it through?</h3><p><a class="text-link" href="tel:+19062216175">Call 906-221-6175</a></p><p><a href="mailto:highplainsimaging590@gmail.com">highplainsimaging590@gmail.com</a></p></div></aside></div></section></main><footer><div class="wrap foot"><strong>High Plains Aerial Imaging LLC</strong><a href="services.html">All Services</a><a href="tel:+19062216175">906-221-6175</a></div></footer><script>const button = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#menu');
 const services = menu.querySelector('details');
 function closeMenu() {
@@ -121,4 +187,110 @@ document.addEventListener('keydown', event => {
   if (hadMenu) button.focus();
   else if (hadDropdown) services.querySelector('summary').focus();
 });
-</script><script src="https://js-na2.hsforms.net/forms/embed/247872141.js" defer></script></body></html>
+</script><script>
+(() => {
+  const form = document.getElementById('quote-request');
+  if (!window.fetch || !window.crypto?.randomUUID || !window.AbortController) return;
+  const endpoint = 'https://hpai-quote-intake.hpai-4736.chatgpt.site/api/quotes';
+  const field = key => form.elements.namedItem(key);
+  const fields = form.querySelector('fieldset');
+  const heading = document.getElementById('quote-title');
+  const feedback = document.getElementById('quote-error');
+  const progress = document.getElementById('quote-progress');
+  const confirmation = document.getElementById('quote-confirmation');
+  const reference = document.getElementById('quote-reference');
+  const fallback = document.getElementById('quote-fallback');
+  const defaultTitle = heading.textContent;
+  const servicesByPage = {
+    'construction-mapping-3d-wyoming.html': 'Construction mapping',
+    'thermal-drone-inspections-wyoming.html': 'Thermal inspection',
+    'agriculture-spraying.html': 'Agricultural spraying',
+    'aerial-mapping-photogrammetry.html': 'Aerial imaging',
+    'crop-health.html': 'Thermal inspection'
+  };
+  const aliases = {
+    agriculture:'Agricultural spraying', spraying:'Agricultural spraying', seeding:'Cover crop seeding',
+    thermal:'Thermal inspection', construction:'Construction mapping', imaging:'Aerial imaging',
+    mapping:'Field mapping', wind:'Wind inspection', '3d':'3D modeling'
+  };
+  const requested = new URLSearchParams(location.search).get('service')?.trim().toLowerCase().replace(/[-_]+/g,' ');
+  const previous = document.referrer && new URL(document.referrer);
+  const suggested = requested
+    ? aliases[requested] || Array.from(field('service').options).find(o => o.value.toLowerCase() === requested)?.value
+    : previous && previous.origin === location.origin && servicesByPage[previous.pathname.split('/').pop()];
+  if (!field('service').value && typeof suggested === 'string') field('service').value = suggested;
+
+  // A retry of the same request reuses its ID, even if only the response was lost.
+  let pending;
+  form.addEventListener('input', event => event.target.setCustomValidity(''));
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (fields.disabled || form.hidden) return;
+    feedback.textContent = '';
+    const data = {};
+    for (const key of ['name','company','email','phone','service','location','timing','details','website']) {
+      const input = field(key);
+      data[key] = input.value.trim();
+      if (input.required && !data[key]) input.setCustomValidity('Please fill in this field.');
+      if (key === 'email' && data[key] && !/^[^\s,;?&#%<>"@]+@[^\s,;?&#%<>"@]+\.[^\s,;?&#%<>"@]+$/.test(data[key])) {
+        input.setCustomValidity('Please use a complete email address, such as name@example.com.');
+      }
+      if (key === 'phone' && data[key] && (!/^[0-9()+.# \-xext]+$/i.test(data[key]) || data[key].replace(/\D/g,'').length < 7)) {
+        input.setCustomValidity('Enter a phone number with an area code, or leave this blank.');
+      }
+      if (!input.reportValidity()) return;
+    }
+    const payload = JSON.stringify(data);
+    if (pending?.payload !== payload) pending = {payload, id:crypto.randomUUID()};
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 20000);
+    fields.disabled = true;
+    form.setAttribute('aria-busy','true');
+    progress.textContent = 'Sending…';
+    let failure = 'We couldn’t confirm delivery. Try again with the same details or contact me by phone or email.';
+    try {
+      const response = await fetch(endpoint, {
+        method:'POST', credentials:'omit', referrerPolicy:'no-referrer', redirect:'error',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({id:pending.id, ...data}), signal:controller.signal
+      });
+      if (response.status === 429) {
+        failure = 'Please wait a few minutes before trying again, or contact me by phone or email.';
+      } else if ([400,413,422].includes(response.status)) {
+        failure = 'Please check your contact information and project details, then try again or contact me directly.';
+      } else if ([200,201].includes(response.status)) {
+        const receipt = await response.json();
+        if (receipt?.ok === true && typeof receipt.reference === 'string' && receipt.reference.trim()) {
+          reference.textContent = 'Reference ' + receipt.reference;
+          pending = null;
+          form.reset();
+          form.hidden = true;
+          fallback.hidden = true;
+          heading.textContent = 'Request received';
+          confirmation.hidden = false;
+          confirmation.focus();
+          return;
+        }
+      }
+    } catch {
+      // An interrupted connection may still have delivered the form.
+    } finally {
+      clearTimeout(timeout);
+      fields.disabled = false;
+      form.removeAttribute('aria-busy');
+      progress.textContent = '';
+    }
+    feedback.textContent = failure;
+    feedback.focus();
+  });
+  document.getElementById('new-request').addEventListener('click', () => {
+    confirmation.hidden = true;
+    reference.textContent = '';
+    heading.textContent = defaultTitle;
+    form.hidden = false;
+    field('name').focus();
+  });
+  fallback.hidden = true;
+  form.hidden = false;
+})();
+</script></body></html>
